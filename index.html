@@ -24,8 +24,14 @@
 		<!--Links-->
 		<div class="sns-wrapper">
 		<div class="header-page-link">
-		<p4><a href="./">Projects</a></p4>
-		</div>
+		<p4><div class="dropdown">Projects</p4>
+		<div class="dropdown-content">
+		<a href="./workingtitle">Working Title</a><br>
+		<a href="./tokyoheavyrocks">Tokyo Heavy Rocks</a><br>
+		<a href="./onland">On Land</a><br>
+		<a href="./parlourgames">Parlour Games</a><br>
+		<a href="./video">Video</a><br>
+		</div></div></div></p4>
 		<div class="header-page-link">
 		<p4><a href="./about">About</a></p4>
 		</div>
@@ -45,7 +51,17 @@
   				<a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
   				<div class="overlay-content">
   			<p>
-  			<a href="./">Projects</a>
+  			<div class="sidenav-mobile">
+  			<button class="dropdown-btn-mobile"><b>Projects</b>
+  			</button>
+  			<div class="dropdown-container-mobile">
+  			<a href="./workingtitle">Working Title</a>
+				<a href="./tokyoheavyrocks">Tokyo Heavy Rocks</a>
+				<a href="./onland">On Land</a>
+				<a href="./parlourgames">Parlour Games</a>
+				<a href="./video">Video</a>
+  			</div>
+  		</div>
 				<a href="./about">About</a>
 				<a href="./blog">Blog</a>
   			</p>
@@ -70,55 +86,8 @@
 		</div>
 	<!--MAIN CONTENT-->
 	<div class="content">
-		<div class="works">
-		<!--Works links-->
-		<!--Working Title-->
-		<div class="wrapperbox">
-			<a href="./workingtitle">
-				<div class="projectwrapper">
-				<img src="./photos/wip-thumb.jpg"><br>
-				<h3>Working Title</h3><br>
-				</div>
-				</a>
-			</div>
-		<!--Tokyo Heavy Rocks-->
-			<div class="wrapperbox">
-				<a href="./tokyoheavyrocks">
-					<div class="projectwrapper">
-					<img src="./photos/geji.jpg"><br>
-					<h3>Tokyo Heavy Rocks</h3><br>
-					</div>
-				</a>
-			</div>
-	  <!--On Land-->
-			<div class="wrapperbox">
-				<a href="./onland">
-					<div class="projectwrapper">
-					<img src="./photos/offchurch.jpg"><br>
-					<h3>On Land</h3><br>
-					</div>
-				</a>
-			</div>
-		<!--Windows-->
-		<div class="wrapperbox">
-			<a href="./parlourgames">
-				<div class="projectwrapper">
-				<img src="./photos/lockdown-thumb.jpg"><br>
-				<h3>Parlour Games</h3><br>
-				</div>
-				</a>
-			</div>
-			<!--Video-->
-			<div class="wrapperbox">
-				<a href="./video">
-					<div class="projectwrapper">
-					<img src="./photos/video-thumb.jpg"><br>
-					<h3>Video</h3><br>
-					</div>
-				</a>
-			</div>
-</div>
-	</div>
+			<img class="desktop homepage-photo" src="./photos/onland/offchurch.jpg">
+			<img class="mobile homepage-photo" src="./photos/onland/onland1.jpg">
 		</div>
 	</div>
 </div>
