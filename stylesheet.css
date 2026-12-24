@@ -571,7 +571,7 @@ iframe {
 }
 .gallery-column {
   flex: 50%;
-  max-width: 48.5%;
+  max-width: 99%;
   padding: 0 2px;
 }
 .profile-img-wrapper{
